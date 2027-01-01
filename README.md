@@ -1,4 +1,4 @@
-# NHL 2005 - XBE Recomp
+# XBE Hockey 2005 - Xbox Static Recompilation
 
 An unofficial native PC port of the original Xbox version of NHL 2005 NTSC USA version, with extended graphics options and other enhancements.
 
@@ -19,7 +19,7 @@ This port was created using the [Xbox XBE Recomp](https://github.com/TGP482/Xbox
 - **Monitor** - Picks the monitor the game shows on, for Fullscreen and Borderless (and where Windowed opens). Lists every connected monitor by its Windows number and desktop resolution.
 - **Display Mode** - Switch between Fullscreen, Borderless and Windowed.
 - **Resolution** - Defaults to your desktop resolution, replacing the original 640x480 resolution.
-- **Aspect Ratio**  - switch between 4:3 or stretched to monitor width. No proper widescreen at this time.
+- **Aspect Ratio**  - switch between 4:3 or stretched to monitor width. CROP allows a zoom option to full screen but cuts off top and bottom. Done in 25% increments up to 100%.
 - **Render Resolution** - Renders the game at 20% to 200% of the output resolution, allowing supersampling or downscaling independent of the window size.
 - **V-Sync** - Reduces screen tearing.
 - **HDR Output** - Enables HDR10 output on displays with Windows HDR turned on, detected automatically. Highlights extend up to the display's peak brightness.

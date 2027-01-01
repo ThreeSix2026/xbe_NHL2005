@@ -82,7 +82,6 @@ Install Visual Studio 2022 with **Desktop development with C++**, **C++ Clang to
 Run `build.bat`. The first build recompiles the game and takes a while. The exe is written to `out\build\release\NHL2005.exe`.
 
 ### Additional notes:
-High detail mod works but does not work with helmets. Haven't investigated, suspect filename for helmet EBO file changed between 2005 and 06+.
 Exit Game shortcut: Hold Back + Start for 3 seconds to automatically exit the game
 F10 Menu Shortcut: Hold Back + Y for 1 second.
 
